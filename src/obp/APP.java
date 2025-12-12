@@ -13,7 +13,7 @@ public class APP {
 		
 		kotxea.arrankatu();
 		
-		System.out.println("nire kotxea " +kotxea.marka+" bat da eta " + kotxea.kolorea);
+		System.out.println("nire Kotxea " +kotxea.marka+" bat da eta " + kotxea.kolorea);
 
 		kotxea2.arrankatu();
 		System.out.println("bigarren kotxea "+kotxea2.marka);
